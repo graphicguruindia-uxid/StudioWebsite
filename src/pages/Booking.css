@@ -1,4 +1,12 @@
-.booking-page { padding: 0 1.25rem 6rem; max-width: 480px; margin: 0 auto; }
+.booking-page { padding: 0 var(--content-pad) 6rem; max-width: var(--content-max); margin: 0 auto; width: 100%; }
+
+@media (min-width: 768px) {
+  .booking-page { padding-bottom: 4rem; }
+}
+
+@media (min-width: 1024px) {
+  .booking-page { max-width: 800px; }
+}
 
 .booking-header {
   display: flex;
@@ -68,6 +76,10 @@
 
 .booking-services { display: flex; flex-direction: column; gap: 0.625rem; }
 
+@media (min-width: 768px) {
+  .booking-services { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; }
+}
+
 .service-option {
   display: flex;
   justify-content: space-between;
@@ -95,6 +107,10 @@
 }
 
 .booking-stylists { display: flex; flex-direction: column; gap: 0.625rem; }
+
+@media (min-width: 768px) {
+  .booking-stylists { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; }
+}
 
 .stylist-option {
   display: flex;
@@ -201,6 +217,14 @@
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 0.5rem;
+}
+
+@media (min-width: 768px) {
+  .booking-times { grid-template-columns: repeat(4, 1fr); }
+}
+
+@media (min-width: 1024px) {
+  .booking-times { grid-template-columns: repeat(5, 1fr); }
 }
 
 .time-slot {

@@ -4,6 +4,14 @@
   gap: 0.5rem;
 }
 
+@media (min-width: 768px) {
+  .more-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.75rem;
+  }
+}
+
 .more-item {
   display: flex;
   align-items: center;
@@ -16,6 +24,8 @@
   color: inherit;
   transition: border-color 0.2s;
 }
+
+.more-item:hover { border-color: var(--color-accent); }
 
 .more-item:active {
   border-color: var(--color-accent);
