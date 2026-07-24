@@ -1,0 +1,83 @@
+.confirm-page {
+  padding: 3rem 1.25rem 6rem;
+  max-width: 480px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.confirm-card {
+  width: 100%;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 2rem 1.5rem;
+  text-align: center;
+  animation: fadeUp 0.5s ease forwards;
+}
+
+.confirm-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.confirm-card h1 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.confirm-subtitle {
+  font-size: 0.875rem;
+  margin-bottom: 1.5rem;
+}
+
+.confirm-details {
+  text-align: left;
+  margin-bottom: 1.5rem;
+  padding: 0.75rem 0;
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.confirm-detail {
+  display: flex;
+  align-items: center;
+  padding: 0.625rem 0;
+}
+
+.confirm-detail + .confirm-detail {
+  border-top: 1px solid rgba(255,255,255,0.04);
+}
+
+.confirm-detail-label {
+  font-size: 0.8125rem;
+  color: var(--color-text-dim);
+  width: 5rem;
+  flex-shrink: 0;
+}
+
+.confirm-detail-value {
+  flex: 1;
+  font-size: 0.9375rem;
+  font-weight: 500;
+}
+
+.confirm-detail-price {
+  font-family: var(--font-display);
+  font-size: 1.0625rem;
+  font-weight: 600;
+  color: var(--color-accent);
+}
+
+.confetti-piece {
+  position: absolute;
+  top: -10px;
+  border-radius: 2px;
+  animation: confettiFall linear forwards;
+}
+
+@keyframes confettiFall {
+  0% { transform: translateY(-10px) rotate(0deg); opacity: 1; }
+  100% { transform: translateY(100vh) rotate(720deg); opacity: 0; }
+}

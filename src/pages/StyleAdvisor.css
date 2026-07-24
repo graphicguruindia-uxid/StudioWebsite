@@ -1,0 +1,137 @@
+.advisor-quiz {
+  animation: fadeUp 0.5s ease forwards;
+}
+
+.advisor-progress {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 2rem;
+}
+
+.advisor-progress-bar {
+  flex: 1;
+  height: 0.375rem;
+  background: var(--color-surface);
+  border-radius: 100px;
+  overflow: hidden;
+}
+
+.advisor-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--color-accent), var(--color-accent-light));
+  border-radius: 100px;
+  transition: width 0.4s ease;
+}
+
+.advisor-progress-text {
+  font-size: 0.75rem;
+  color: var(--color-text-dim);
+  flex-shrink: 0;
+}
+
+.advisor-quiz h2 {
+  font-size: 1.25rem;
+  margin-bottom: 1.25rem;
+  line-height: 1.4;
+}
+
+.advisor-options {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.advisor-option {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.125rem;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  text-align: left;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.advisor-option:active {
+  border-color: var(--color-accent);
+  transform: scale(0.98);
+}
+
+.advisor-option-icon {
+  font-size: 1.5rem;
+  flex-shrink: 0;
+}
+
+.advisor-result {
+  text-align: center;
+}
+
+.advisor-result-icon {
+  font-size: 3rem;
+  margin-bottom: 0.75rem;
+}
+
+.advisor-result h2 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.advisor-result > p {
+  margin-bottom: 1.5rem;
+}
+
+.advisor-section {
+  text-align: left;
+  margin-bottom: 1.5rem;
+}
+
+.advisor-section h3 {
+  font-size: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.advisor-services {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.advisor-service-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.875rem 1rem;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  text-decoration: none;
+  color: inherit;
+  font-size: 0.875rem;
+}
+
+.advisor-service-item span:last-child {
+  font-family: var(--font-display);
+  color: var(--color-accent);
+  font-weight: 600;
+}
+
+.advisor-products {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.advisor-product-chip {
+  display: flex;
+  align-items: center;
+  gap: 0.375rem;
+  padding: 0.5rem 1rem;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 100px;
+  font-size: 0.8125rem;
+}

@@ -1,0 +1,152 @@
+.wait-current {
+  padding: 1.5rem;
+  border-radius: var(--radius-md);
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.wait-current-time {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.wait-current-label {
+  font-size: 0.8125rem;
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.wait-current-value {
+  font-family: var(--font-display);
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--color-accent);
+  animation: pulseWait 2s ease-in-out infinite;
+}
+
+@keyframes pulseWait {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
+
+.wait-current-tip {
+  font-size: 0.8125rem;
+  margin-top: 0.75rem;
+  color: var(--color-accent);
+}
+
+.wait-days {
+  display: flex;
+  gap: 0.5rem;
+  margin: 0 -1.25rem 1.5rem;
+  padding: 0 1.25rem;
+  overflow-x: auto;
+  scroll-padding-left: 1.25rem;
+}
+
+.wait-day-btn {
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.75rem 1rem;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.wait-day-btn.active {
+  border-color: var(--color-accent);
+  background: rgba(196, 149, 106, 0.06);
+}
+
+.wait-day-btn.today {
+  color: var(--color-accent);
+}
+
+.wait-day-badge {
+  font-size: 0.625rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-accent);
+}
+
+.wait-chart h3 {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+.wait-bar-row {
+  margin-bottom: 1rem;
+}
+
+.wait-bar-row.current {
+  background: rgba(196, 149, 106, 0.04);
+  border-radius: var(--radius-sm);
+  padding: 0.75rem;
+  margin: 0 -0.75rem 1rem;
+}
+
+.wait-bar-info {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  margin-bottom: 0.5rem;
+}
+
+.wait-bar-icon {
+  font-size: 1.125rem;
+  width: 1.5rem;
+  text-align: center;
+}
+
+.wait-bar-label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.wait-bar-time {
+  display: block;
+  font-size: 0.6875rem;
+  color: var(--color-text-dim);
+}
+
+.wait-bar-minutes {
+  margin-left: auto;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 0.9375rem;
+  color: var(--color-accent);
+}
+
+.wait-bar-track {
+  height: 0.5rem;
+  background: rgba(255,255,255,0.04);
+  border-radius: 100px;
+  overflow: hidden;
+}
+
+.wait-bar-fill {
+  height: 100%;
+  border-radius: 100px;
+  transition: width 0.5s ease;
+  min-width: 4%;
+}
+
+.wait-note {
+  margin-top: 1.5rem;
+  padding: 1rem;
+  text-align: center;
+}
+
+.wait-note p {
+  font-size: 0.75rem;
+  color: var(--color-text-dim);
+}
